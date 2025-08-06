@@ -1,0 +1,178 @@
+<!-- Data Tabled Css  --><html lang="en"><head><link rel="stylesheet" href="css/jquery.dataTables.min.css">
+<script src="js/jquery.min.js"></script>
+    <script src="js/sweetalert2.all.min.js"></script>
+    <!-- Fav  -->
+    <script src="js/sweetalert.min.js"></script>
+    <link href="css/jquery.fancybox.min.css" rel="stylesheet">
+    <!-- Style for Dialog Box -->
+<script src="js/jquery.min_1.js"></script>
+<script src="js/jquery.fancybox.min.js"></script>
+<link rel="stylesheet" href="css/jquery.fancybox.min.css">
+  
+<!-- font awesome icon -->
+<link rel="stylesheet" href="css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  
+  
+
+
+<link rel="icon" href="images/favicon-16x16.png">
+
+
+  
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>RTPS-4 || Sign up for</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+  <link href="https://serviceonline.bihar.gov.avth.us/_web/img/favicon.png" rel="icon">
+  <link href="https://serviceonline.bihar.gov.avth.us/_web/img/favicon.png" rel="apple-touch-icon">
+  <link href="https://fonts.gstatic.com/" rel="preconnect">
+  <link rel="stylesheet" href="css/font-awesome.min.css">
+  <link href="css_1" rel="stylesheet">
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/bootstrap-icons.css" rel="stylesheet">
+  <link href="css/boxicons.min.css" rel="stylesheet">
+  <link href="css/quill.snow.css" rel="stylesheet">
+  <link href="css/quill.bubble.css" rel="stylesheet">
+  <link href="css/remixicon.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/style%281%29.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/getStarted1.css">
+  <link rel="stylesheet" href="css/font-awesome.css">
+<link rel="stylesheet" href="css/font-awesome.min%281%29.css">
+<link rel="stylesheet" href="css/goole_fonts_jp.css">
+<style>
+ body {  
+    background-image: linear-gradient(rgba(237, 255, 255, 0.8), rgba(237, 255, 255, 0.8)), url("images/background.jpg");
+    background-repeat: repeat;
+    background-size: cover;
+    font-family: 'Nunito', sans-serif;
+ }
+ .float-item1{
+   color: #fff;	
+   display: inline-block;
+   text-transform: uppercase;
+   text-decoration: none;
+   position: relative;
+   z-index:100;
+   background: red;
+   width: 30px;
+   text-align: center;
+   font-size: 11px;
+   padding: 10px 0;
+   height: 40px;
+   border-bottom: 1px solid hsla(0,0%,100%,.45);
+   margin: 0;
+   width: 33.3%;
+   float: left;
+   }
+</style>
+</head>
+<body style="">
+  <main>
+    <div class="container">
+      <section class="section register min-vh-100 d-flex flex-column align-items-center justify-content-center py-4">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-5 col-md-6 d-flex flex-column align-items-center justify-content-center">
+              <div class="card mb-5" style="border-radius: 15px;border:2px solid #d5d5d5!important;border-bottom: 5px solid #673efd !important;">
+                <div class="card-body">					
+                  <div class="" align="justify"><br>
+                    <p class="text-center fs-5" style="color:black;" align="justyfy">Sign up for <b style="color:#007bff;">JanParichayÂ&nbsp;<img src="images/menu.svg" height="15"></b></p>
+                    <p class="text-center small">
+										</p>
+					<div id="extraTabs">
+					<ul class="tab-group pt-4">
+						<a href="https://serviceonline.bihar.gov.avth.us/login.php" class="btn1 float-item1 " style="border-bottom: 2px solid #2c78db;border-right: 3px solid white;">Login</a>
+						<a href="https://serviceonline.bihar.gov.avth.us/SignUp.php" class="btn1 float-item1 active" style="border-bottom: 2px solid #2c78db;border-right: 3px solid white;">Signup</a>
+						<a href="#" class="btn1 float-item1 " style="border-bottom: 2px solid #2c78db;">Forgot</a>
+					</ul>
+					</div>
+                  </div>
+				  				  <form class="row g-3 needs-validation" novalidate="" action="https://serviceonline.bihar.gov.avth.us/SignUp.php" method="POST">
+                    <div class="col-12">
+                      <label for="yourUsername" class="form-label">Name</label>
+                      <div class="input-group has-validation">
+                        <input type="text" name="name" class="form-control" required="">
+                        <div class="invalid-feedback">Please enter your Name.</div>
+                      </div>
+                    </div>
+					<div class="col-12">
+                      <label for="yourUsername" class="form-label">Mobile</label>
+                      <div class="input-group has-validation">
+                        <input type="number" name="mobile" class="form-control" pattern="[1-9]{1}[0-9]{9}" required="">
+                        <div class="invalid-feedback">Please enter your Mobile.</div>
+                      </div>
+                    </div>
+					<div class="col-12">
+                      <label for="yourUsername" class="form-label">Email ID</label>
+                      <div class="input-group has-validation">
+                        <input type="text" name="email" class="form-control" required="">
+                        <div class="invalid-feedback">Please enter your Email ID.</div>
+                      </div>
+                    </div>					
+                    <div class="col-12">
+                      <label for="yourPassword" class="form-label">Password</label>
+                      <input type="password" name="password" class="form-control" required="">
+                      <div class="invalid-feedback">Please enter your password!</div>
+                    </div>       
+                    <div class="col-12">
+                      <label for="yourPassword" class="form-label">Retype password</label>
+                      <input type="password" name="cpassword" class="form-control" required="">
+                      <div class="invalid-feedback">Please enter your password!</div>
+                    </div> 
+                    <div class="col-12">
+                      <button class="btn btn-primary w-100" name="submit" style="background-color:#28a745;" type="submit">Sign up</button>
+                    </div>
+                    <div class="row">
+            <div class="col-8">
+              <div class="icheck-primary">
+                <input type="hidden" name="reg" value="ahkweb">
+               
+                <input type="hidden" id="agreeTerms" name="terms" value="agree">
+                <label for="agreeTerms">
+                  <a href="#"></a>
+                </label>
+              </div>
+            </div>
+                  
+				  					<h5 style="margin-top: 20px;">
+					<span>OR</span>
+					<div style="font-size: 15px; font-weight: 400">Continue with</div>
+					</h5>
+				   <div class="row">
+				   <div class="col-4">
+				   <img src="images/digiLocker_logo_01.png" width="100%">
+				   </div>
+				   <div class="col-4">
+				   <img src="images/parichay_image.png" width="100%">
+				   </div>
+				   <div class="col-4">
+				   <img src="images/e-pramaan1.jpeg" width="100%">
+				   </div>
+				   </div>
+				   <h5 style="margin-top: 20px;">
+					<br>
+	</h5><h4 style="text-align: center; font-size: medium; font-weight: 500;">
+			New user? <a href="https://serviceonline.bihar.gov.avth.us/SignUp.php" class="text-primary cursor-pointer font-weight-bold" id="btnRegisterNow">Sign up for
+				MeriPehchaan</a>
+		</h4>
+                </div></form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div></section>
+    </div>
+  </main>
+  <a href="https://serviceonline.bihar.gov.avth.us/SignUp.php" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <script src="apexcharts.min.js.download"></script>
+  <script src="bootstrap.bundle.min.js.download"></script>
+  <script src="chart.min.js.download"></script>
+  <script src="echarts.min.js.download"></script>
+  <script src="quill.min.js.download"></script>
+  <script src="simple-datatables.js.download"></script>
+  <script src="tinymce.min.js.download"></script>
+  <script src="validate.js.download"></script>
+  <script src="main.js.download"></script>
+
+<svg id="SvgjsSvg1001" width="2" height="0" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:svgjs="http://svgjs.dev" style="overflow: hidden; top: -100%; left: -100%; position: absolute; opacity: 0;"><defs id="SvgjsDefs1002"></defs><polyline id="SvgjsPolyline1003" points="0,0"></polyline><path id="SvgjsPath1004" d="M0 0 "></path></svg></body></html>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+"http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg viewBox="0 0 935 1210" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<clipPath id="c0"><path d="M43.3 1166.9V43.3H891V1166.9Z"/></clipPath>
+<clipPath id="c1"><path d="M568.3 763.9V252.1h802.1V763.9Z"/></clipPath>
+<style type="text/css"><![CDATA[
+.g0{
+fill: #808080;
+}
+.g1{
+fill: #2C2C2C;
+}
+.g2{
+fill: #9A9A9A;
+}
+.g3{
+fill: #EEE;
+}
+.g4{
+fill: none;
+stroke: #000;
+stroke-width: 0.152;
+stroke-miterlimit: 10;
+}
+]]></style>
+</defs>
+<path d="M52.7 43.3v2.3H879.3l2.3 -2.3H52.7Z" class="g0"/>
+<path d="M55 1145.8l-2.3 2.3H881.6v-2.3H55Z" class="g1"/>
+<path d="M52.7 43.3V1148.1l2.3 -2.3V43.3H52.7Z" class="g0"/>
+<path d="M879.3 45.6V1148.1h2.3V43.3l-2.3 2.3Z" class="g1"/>
+<path d="M57.4 48v1.1H875.7L876.9 48H57.4Z" class="g1"/>
+<path d="M58.5 916.8L57.4 918H876.9v-1.2H58.5Z" class="g0"/>
+<path d="M57.4 48V918l1.1 -1.2V48H57.4Z" class="g1"/>
+<path d="M875.7 49.1V918h1.2V48l-1.2 1.1Z" class="g0"/>
+<path d="M79.7 347.4v1.1H853.4l1.2 -1.1H79.7Z" class="g2"/>
+<path d="M80.8 348.5l-1.1 1.2H854.6v-1.2H80.8Z" class="g3"/>
+<path d="M79.7 347.4v2.3l1.1 -1.2v-1.1H79.7Z" class="g2"/>
+<path d="M853.4 348.5v1.2h1.2v-2.3l-1.2 1.1Z" class="g3"/>
+<path d="M57.4 920.4v1.1H875.7l1.2 -1.1H57.4Z" class="g1"/>
+<path d="M58.5 940.3l-1.1 1.2H876.9v-1.2H58.5Z" class="g0"/>
+<path d="M57.4 920.4v21.1l1.1 -1.2V920.4H57.4Z" class="g1"/>
+<path d="M875.7 921.5v20h1.2V920.4l-1.2 1.1Z" class="g0"/>
+<path d="M57.4 943.8V945H875.7l1.2 -1.2H57.4Z" class="g1"/>
+<path d="M58.5 1142.3l-1.1 1.1H876.9v-1.1H58.5Z" class="g0"/>
+<path d="M57.4 943.8v199.6l1.1 -1.1V943.8H57.4Z" class="g1"/>
+<path d="M875.7 945v198.4h1.2V943.8l-1.2 1.2Z" class="g0"/>
+<g clip-path="url(#c0)">
+<image preserveAspectRatio="none" x="434" y="118" width="66" height="71" xlink:href="img/1.jpg"/>
+<image preserveAspectRatio="none" x="761" y="95" width="94" height="117" xlink:href="img/2.jpg"/>
+<image preserveAspectRatio="none" x="83" y="634" width="176" height="176" xlink:href="img/3.jpg"/>
+</g>
+<path d="M-7608.2 1165.7H38225" class="g4"/>
+<image clip-path="url(#c1)" preserveAspectRatio="none" x="570" y="701" width="229" height="61" xlink:href="img/4.png"/>
+</svg>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+"http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg viewBox="0 0 909 1286" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<clipPath id="c0"><path d="M571.4 944.2V869.3H783.8v74.9Z"/></clipPath>
+<style type="text/css"><![CDATA[
+.g0{
+fill: #FFF;
+}
+.g1{
+fill: none;
+stroke: #000;
+stroke-width: 0.763;
+stroke-linecap: square;
+stroke-miterlimit: 10;
+}
+.g2{
+fill: none;
+stroke: #000;
+stroke-width: 1.103;
+stroke-linecap: square;
+stroke-miterlimit: 10;
+}
+.g3{
+fill: none;
+stroke: #000;
+stroke-width: 1.527;
+stroke-linecap: square;
+stroke-miterlimit: 10;
+}
+.g4{
+fill: none;
+stroke: #000;
+stroke-width: 1.527;
+stroke-miterlimit: 10;
+}
+]]></style>
+</defs>
+<path d="M47.4 1248.2H864.7V33.6H47.4V1248.2Z" class="g0"/>
+<path d="M47.4 1248.2H864.7V33.6H47.4V1248.2" class="g1"/>
+<image preserveAspectRatio="none" x="396" y="72" width="107" height="107" xlink:href="img/1.jpg"/>
+<path d="M316.3 587.4h171" class="g2"/>
+<path d="M693.6 548.5H849.4v-162H693.6v162Z" class="g0"/>
+<path d="M693.6 548.5H849.4v-162H693.6v162" class="g3"/>
+<image preserveAspectRatio="none" x="713" y="400" width="111" height="141" xlink:href="img/2.jpg"/>
+<path d="M48.9 1189.4H864.7" class="g4"/>
+<image preserveAspectRatio="none" x="535" y="1244" width="366" height="42" xlink:href="img/3.png"/>
+<image clip-path="url(#c0)" preserveAspectRatio="none" x="573" y="874" width="206" height="69" xlink:href="img/4.png"/>
+</svg>
